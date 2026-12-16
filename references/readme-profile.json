@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 457｜Compartment Cutaway: keeps the photograph and turns its subject and typical objects into one symmetrical white shape on a single vivid colour, divided into icon compartments. The hue is the photo's most vivid colour, mid-key and saturated against white, bright, warm and crisp; lines and icons are thin, even, and the same colour. The weight sits low on a central axis, the white shape bleeds off the bottom, and the top, left and right keep even margins. Reversed lettering, any language, simplified characters if Chinese, names an object, action or place: a short title in lines at the top right, the largest, with one small English line, and small type and dates at the top left, with no reflective sayings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-457 or asks for a compartment cutaway from a photo.",
+  "short_description": "剖视分格：把主体和典型物件收成对称白形，在单色色场里切成格",
+  "zh-CN": {
+    "name": "剖视分格",
+    "tagline": "把主体和典型物件收成对称白形，在单色色场里切成格。",
+    "look": "上半留着原照片，真实的摄影风貌还在，不往这里加字。下半换成满版的一种鲜亮专色，把主体和典型物件收成一块对称的大白形，从色场里整块挖出，再剖切成分格，格里用同样粗细的同色细线画简笔图标；色相取照片里最鲜明的那一种，随照片而变，中调、高纯、一种颜色对白，看着明快、温热、利落。大形沿中轴对称，重心沉在下面，白形从底边出血，上、左、右留出清楚匀齐的页边，图和字占下半大半，像一份理性温和的图解。字是反白细字，排成展签：右上是组里最大的分行短标题，配一行英文小字，左上是一列小字和日期；标题取照片里的具体物件、动作或地点，语种不限，用到中文时写简体，不写感悟。",
+    "traits": [
+      "满版单色色场",
+      "对称反白大形",
+      "剖切分格与同色简笔",
+      "重心下沉、底边出血",
+      "展签式反白细字"
+    ],
+    "good": [
+      "主体清楚、旁边有几件典型物件的照片：一只猫和椅子、一扇门和花、一盒便当",
+      "能收成一块对称大形的生活角落和小建筑：庭院、客厅、海边木屋",
+      "颜色鲜明、姿态或组合清楚的人或物：坐着的人、一束花、一组茶具"
+    ],
+    "poor": [
+      "要在设计里保留全部细节、阴影、透视或好几种颜色的需求",
+      "抽不出鲜明颜色，主体和物件也分不开的灰暗杂景",
+      "一群人、整条商业街，或要写感悟、在上半照片上加字的需求"
+    ]
+  },
+  "en": {
+    "name": "Compartment Cutaway",
+    "tagline": "Turns the subject into one symmetrical white cutaway, sliced into icon compartments on a single vivid colour.",
+    "look": "The upper half keeps the photograph as it is, with no words added. The lower half becomes a full-bleed field of one vivid spot colour and gathers the subject and its typical objects into one symmetrical white shape, cut out as a solid block and sliced into compartments, the simple icons and dividing lines drawn in thin lines of that same colour at one even weight; the hue is the photograph's most vivid colour and changes with it, a mid-key, highly saturated contrast of one colour against white, bright, warm and crisp. The shape is balanced on a central axis, the weight sits low, the white bleeds off the bottom, and the top, left and right keep clear even margins, image and lettering filling most of the lower half as a rational, gentle modernist diagram. Thin reversed-out exhibition lettering, in any language and in simplified characters when Chinese, puts the largest short title, broken into lines, at the top right with one line of small English, and a column of small type and dates at the top left; the title names a specific object, action or place, and it is not a reflective saying.",
+    "traits": [
+      "Full-bleed single colour",
+      "Symmetrical white cutaway",
+      "Compartments of line icons",
+      "Low weight, bottom bleed",
+      "Thin reversed exhibition type"
+    ],
+    "good": [
+      "A clear subject with a few typical objects beside it: a cat and a chair, a door and flowers, a bento box",
+      "A lived-in corner or small building that can become one symmetrical shape: a courtyard, a living room, beach huts",
+      "A vivid colour and a clear pose or set: a seated person, a bunch of flowers, a tea set"
+    ],
+    "poor": [
+      "Requests to keep every detail, the shadows, the perspective, or several colours in the design",
+      "Grey, muddled scenes with no vivid colour and no subject or objects that can be pulled apart",
+      "A crowd, a whole shopping street, a reflective saying, or new words on the photograph"
+    ]
+  },
+  "ja": {
+    "name": "仕切り断面",
+    "tagline": "主体と典型的な物を対称の白い形にまとめ、一色の色面で仕切ります。",
+    "look": "上半分は元の写真のまま、本物の見え方を残し、新しい文字は置きません。下半分は写真でいちばん鮮やかな一色を一面に敷き、主体と典型的な物を左右対称の大きな白い形にして色から一塊で抜き、仕切りで区切って、同じ太さの同色の細線で簡単なアイコンを並べ、色は写真とともに変わり、中間の明るさで彩度が高く、白との対比は明るく温かくきっぱりしています。形は中心軸で釣り合い、重心を下に置き、白い形は下端で裁ち落とし、上と左右に揃った余白を残し、図と文字が下半分の大部分を占める、理性的で穏やかな図解です。文字は白抜きの細い展示ラベルで、右上に組の中で最も大きい折り返しの短い題と英語の一行、左上に小さな字と日付の列を置き、題は写真にある具体的な物、動作、場所から取り、使う言語は自由、中国語は簡体字、感想は書きません。",
+    "traits": [
+      "一面の単色",
+      "対称の白抜き大形",
+      "仕切りと細い同色アイコン",
+      "下に重心、下端で裁ち落とし",
+      "展示ラベルの白抜き細字"
+    ],
+    "good": [
+      "主体がはっきりし、典型的な物がそばにある写真：猫と椅子、扉と花、弁当",
+      "対称の大きな形にまとまる生活の一角や小さな建物：中庭、居間、海の小屋",
+      "色が鮮やかで、姿勢や組み合わせが分かるもの：座った人、花束、茶器"
+    ],
+    "poor": [
+      "設計に細部、影、遠近、何色も残したい場合",
+      "鮮やかな色が取れず、主体と物が分かれないグレーで雑然とした景色",
+      "大勢の人、商店街全体、感想文、または上の写真への文字入れ"
+    ]
+  },
+  "ko": {
+    "name": "칸 단면도",
+    "tagline": "주체와 전형적인 물건을 대칭의 흰 형태로 모아 단색 바탕에서 칸으로 나눕니다.",
+    "look": "위쪽은 원래 사진 그대로, 사진의 모습을 남기고 새 글자는 넣지 않습니다. 아래쪽은 사진에서 가장 선명한 색 하나로 면을 채우고, 주체와 전형적인 물건을 좌우 대칭의 큰 흰 형태로 모아 색면에서 통째로 파낸 다음 칸으로 나누며, 같은 굵기의 같은 색 가는 선으로 간단한 아이콘을 넣고, 색은 사진마다 바뀌어 중간 밝기와 높은 채도의 한 색과 흰색이 밝고 따뜻하고 단정하게 대비됩니다. 형태는 중심축으로 균형을 잡고 무게는 아래에 있으며, 흰 형태는 아래 가장자리를 넘어가고, 위와 왼쪽과 오른쪽에는 고른 여백이 있어 그림과 글자가 아래쪽의 대부분을 채우는 이성적이고 온화한 도해입니다. 글자는 흰색의 가는 전시 라벨이며, 오른쪽 위에는 묶음에서 가장 큰 줄바꿈 짧은 제목과 영어 작은 한 줄, 왼쪽 위에는 작은 글자와 날짜가 놓이고, 제목은 사진의 구체적인 물건, 동작, 장소에서 오며, 언어는 제한이 없고 중국어를 쓰면 간체이며 감상 문구는 쓰지 않습니다.",
+    "traits": [
+      "가득 찬 단색 바탕",
+      "대칭의 흰 큰 형태",
+      "칸과 같은색 가는 선 아이콘",
+      "아래쪽 무게, 밑변 넘침",
+      "전시 라벨의 흰 가는 글자"
+    ],
+    "good": [
+      "주체가 분명하고 곁에 전형적인 물건이 있는 사진: 고양이와 의자, 문과 꽃, 도시락",
+      "대칭의 큰 형태로 모을 수 있는 생활 구석과 작은 건물: 마당, 거실, 해변 나무집",
+      "색이 선명하고 자세나 구성이 분명한 것: 앉은 사람, 꽃다발, 다기"
+    ],
+    "poor": [
+      "디자인에 세부, 그림자, 원근, 여러 색을 그대로 남기고 싶은 경우",
+      "선명한 색이 없고 주체와 물건이 엉킨 회색의 어수선한 장면",
+      "여러 사람, 상점가 전체, 감상 문구, 또는 위쪽 사진에 글자를 넣는 요구"
+    ]
+  },
+  "ar": {
+    "name": "مقطع الخانات",
+    "tagline": "يجمع الموضوع وأغراضه في شكل أبيض متماثل، ويقطعه خانات على لون واحد زاه.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بمظهرها الفوتوغرافي، ومن دون كلمات جديدة. يصير النصف السفلي حقلاً يملؤه لون واحد هو أشد لون في الصورة، ويتبدل مع الصورة، فيُجمع الموضوع وأغراضه المميزة في شكل أبيض كبير متماثل يُفرَّغ كتلة واحدة ثم يُقسَّم إلى خانات فيها أيقونات بخطوط رفيعة متساوية من اللون نفسه، على تباين متوسط الإضاءة عالي الإشباع بين لون واحد والأبيض، بمزاج مشرق ودافئ وحازم. يتوازن الشكل على محور في الوسط ويثقل نحو الأسفل، ويخرج الشكل الأبيض من الحافة السفلى، مع هوامش واضحة متساوية في الأعلى واليسار واليمين، فيملأ الرسم والكتابة معظم النصف السفلي كمخطط حديث عقلاني هادئ. تأتي الكتابة بيضاء رفيعة كبطاقة معرض: عنوان قصير موزع على أسطر هو الأكبر في المجموعة أعلى اليمين مع سطر إنجليزي صغير، وعمود من حروف صغيرة وتواريخ أعلى اليسار، ويُؤخذ العنوان من غرض أو حركة أو مكان محدد في الصورة، بأي لغة، وبالأحرف الصينية المبسطة إن كُتب بالصينية، ومن دون عبارات تأملية.",
+    "traits": [
+      "حقل بلون واحد",
+      "شكل أبيض متماثل مفرّغ",
+      "خانات وأيقونات بخط رفيع",
+      "ثقل سفلي وخروج من الحافة",
+      "كتابة معرض بيضاء رفيعة"
+    ],
+    "good": [
+      "موضوع واضح وإلى جانبه أغراض مميزة: قطة وكرسي، باب وزهور، علبة طعام",
+      "ركن معيشة أو مبنى صغير يمكن جمعه في شكل متماثل واحد: فناء، غرفة جلوس، أكواخ شاطئ",
+      "لون زاهٍ ووضعية أو مجموعة واضحة: شخص جالس، باقة زهور، طقم شاي"
+    ],
+    "poor": [
+      "طلب الإبقاء في التصميم على كل التفاصيل أو الظلال أو المنظور أو ألوان عدة",
+      "مشهد رمادي مشوش بلا لون زاهٍ، لا ينفصل فيه الموضوع عن أغراضه",
+      "حشد أو شارع متاجر كامل، أو عبارة تأملية، أو كلمات جديدة على الصورة"
+    ]
+  }
+}

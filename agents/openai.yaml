@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 457"
+  short_description: "剖视分格：把主体和典型物件收成对称白形，在单色色场里切成格"
+  default_prompt: "Use $xxd-panel-457 to turn my photo into Compartment Cutaway artwork."
